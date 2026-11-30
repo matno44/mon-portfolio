@@ -1,5 +1,35 @@
 [
     {
+        "date": "30/11/2026",
+        "category": "Développement",
+        "title": "Optimiser WordPress : Un Guide Pratique pour les Performances",
+        "source": "DEV Community",
+        "tool": "Agrégateur RSS / Script",
+        "link": "https://dev.to/jabinpou/wordpress-slow-after-login-build-a-request-level-performance-checklist-27l4",
+        "analysis": "De mon point de vue, comprendre la distinction entre les performances pour les visiteurs et les utilisateurs connectés est fondamental pour tout développeur souhaitant créer des applications fluides. Une approche analytique des performances peut transformer l'expérience utilisateur et optimiser le temps de chargement, ce qui est déterminant dans un environnement numérique compétitif.",
+        "score": 4
+    },
+    {
+        "date": "30/11/2026",
+        "category": "Développement",
+        "title": "Quand le talent est sous-estimé : un consultant à la rescousse",
+        "source": "Artificial Intelligence on Medium",
+        "tool": "Agrégateur RSS / Script",
+        "link": "https://medium.com/@codexlab/my-best-engineer-was-denied-a-promotion-three-months-later-we-hired-him-as-a-consultant-f1c2db4e38a3?source=rss------artificial_intelligence-5",
+        "analysis": "Ce qui me paraît essentiel ici, c'est la nécessité de reconnaître les compétences techniques au-delà des titres, car cela peut influencer la carrière des professionnels dans le secteur. L'impact d'un tel manque de reconnaissance peut mener à des pertes de talents précieux, soulignant l'importance d'une évaluation juste et objective des capacités des développeurs.",
+        "score": 4
+    },
+    {
+        "date": "30/11/2026",
+        "category": "Outils",
+        "title": "Rinderr : L'innovation qui fait briller les alliances",
+        "source": "Hacker News: Newest",
+        "tool": "Agrégateur RSS / Script",
+        "link": "https://rinderr.com/en/swipe",
+        "analysis": "Cet article me fait réaliser que la manière dont les technologies modernes transforment des secteurs traditionnels comme le bijou est fascinante et prometteuse. L'impact de telles applications sur l'expérience utilisateur et le commerce en ligne pourrait redéfinir les standards d'engagement client dans l'e-commerce.",
+        "score": 3
+    },
+    {
         "date": "23/11/2026",
         "category": "Outils",
         "title": "Transition vers Google Home : Un tournant stratégique",
